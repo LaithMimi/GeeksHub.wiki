@@ -1,218 +1,218 @@
-# תכנון הפרויקט - GeeksHub
+# Project Plan - GeeksHub
 
-**תאריכי הפרויקט:** 24/12/2025 - 01/07/2026  
-**משך הפרויקט:** ~27 שבועות (13 ספרינטים דו-שבועיים)  
-**מתודולוגיה:** Agile/Scrum עם ספרינטים של שבועיים  
+**Project dates:** 24/12/2025 - 01/07/2026  
+**Project duration:** ~27 weeks (13 bi-weekly sprints)  
+**Methodology:** Agile/Scrum with 2-week sprints  
 
 ---
 
-## לוח זמנים - ספרינטים דו-שבועיים
+## Schedule - Bi-weekly sprints
 
 ### 📅 Sprint 1: 24/12/2025 - 06/01/2026
-**שלב:** תכנון ופיתוח UI בסיסי  
+**Phase:** Planning + basic UI development  
 
-**מטרות:**
-- הקמת תשתית Frontend (React + TypeScript + Vite)
-- יצירת מבנה רכיבים בסיסי (Layout, Router)
-- פיתוח רכיבי Auth (SignIn, Reset Password)
-- תכנון ארכיטקטורת Backend (PRD, מודלים)
+**Goals:**
+- Set up Frontend infrastructure (React + TypeScript + Vite)
+- Create basic component structure (Layout, Router)
+- Build Auth components (SignIn, Reset Password)
+- Design Backend architecture (PRD, models)
 
-**תוצרים:**
-- תשתית פרויקט פעילה
-- מסכי Authentication בסיסיים
-- מסמכי תכנון
+**Deliverables:**
+- Working project scaffold
+- Basic authentication screens
+- Planning documents
 
 ### 📅 Sprint 2: 07/01/2026 - 20/01/2026
-**שלב:** פיתוח Dashboard ומערכת Courses  
+**Phase:** Dashboard + Courses system  
 
-**מטרות:**
-- פיתוח Dashboard אישי לסטודנטים
-- מערכת Pinned Courses (Local Storage)
-- עמוד רשימת קורסים (Courses)
-- CourseShell + ניווט פנימי (Materials/Notes/Exams)
+**Goals:**
+- Build a personal student dashboard
+- Pinned Courses system (Local Storage)
+- Courses list page
+- CourseShell + internal navigation (Materials/Notes/Exams)
 
-**תוצרים:**
-- דשבורד פונקציונלי
-- מערכת ניהול קורסים
-- רכיב FileViewer לתצוגת PDF
+**Deliverables:**
+- Functional dashboard
+- Course management system
+- FileViewer component for PDF viewing
 
 ### 📅 Sprint 3: 21/01/2026 - 03/02/2026
-**שלב:** פורטל Admin ותשתית Backend  
+**Phase:** Admin portal + Backend foundation  
 
-**מטרות:**
-- פיתוח AdminShell + Moderation Queue
-- הקמת תשתית Backend (Node.js/Python + Database)
-- יישום API בסיסי (Auth, Users)
-- הגדרת Supabase/PostgreSQL Schema
+**Goals:**
+- Build AdminShell + Moderation Queue
+- Set up Backend infrastructure (Node.js/Python + Database)
+- Implement basic API (Auth, Users)
+- Define Supabase/PostgreSQL schema
 
-**תוצרים:**
-- פורטל Admin פונקציונלי (Mock Data)
-- Backend Server ראשוני
-- חיבור DB
+**Deliverables:**
+- Functional Admin portal (Mock Data)
+- Initial backend server
+- Database connection
 
 ### 📅 Sprint 4: 04/02/2026 - 17/02/2026
-**שלב:** אינטגרציה Frontend-Backend  
+**Phase:** Frontend-Backend integration  
 
-**מטרות:**
-- חיבור Auth למערכת אמת (JWT/Session)
-- API Endpoints לקורסים וקבצים
-- החלפת Mock Data ב-Real API Calls
-- ניהול State עם TanStack Query
+**Goals:**
+- Connect Auth to a real system (JWT/Session)
+- API endpoints for courses and files
+- Replace mock data with real API calls
+- Manage state using TanStack Query
 
-**תוצרים:**
-- מערכת משולבת Frontend-Backend
-- Authentication פעיל
-- API תפעולי
+**Deliverables:**
+- Integrated Frontend + Backend system
+- Working authentication
+- Operational API
 
 ### 📅 Sprint 5: 18/02/2026 - 03/03/2026
-**שלב:** מערכת העלאות וניהול קבצים  
+**Phase:** File upload + file management  
 
-**מטרות:**
-- יישום Upload API (S3/Cloudinary/Local Storage)
-- תהליך Moderation: Upload → Pending → Approve/Reject
-- Audit Log למעקב פעולות Admin
-- RequestService Integration
+**Goals:**
+- Implement Upload API (S3/Cloudinary/Local Storage)
+- Moderation flow: Upload → Pending → Approve/Reject
+- Admin Audit Log for action tracking
+- RequestService integration
 
-**תוצרים:**
-- מערכת העלאות פעילה
-- תהליך אישור תוכן
-- לוג ביקורת
+**Deliverables:**
+- Working upload system
+- Content approval workflow
+- Audit log
 
 ### 📅 Sprint 6: 04/03/2026 - 17/03/2026
-**שלב:** AI Assistant ו-Search  
+**Phase:** AI Assistant + Search  
 
-**מטרות:**
-- חיבור AssistantPanel ל-AI API (OpenAI/Anthropic)
-- יישום חיפוש בתוך קבצים (Vector Search/Elasticsearch)
-- שמירת הקשר שיחה (Chat History)
-- הצגת מקורות (Source Citations)
+**Goals:**
+- Connect AssistantPanel to an AI API (OpenAI/Anthropic)
+- Implement in-file search (Vector Search/Elasticsearch)
+- Store conversation context (Chat History)
+- Show sources (Source Citations)
 
-**תוצרים:**
-- עוזר AI פעיל
-- מנוע חיפוש
-- מעקב היסטוריית שיחה
+**Deliverables:**
+- Working AI assistant
+- Search engine
+- Chat history tracking
 
 ### 📅 Sprint 7: 18/03/2026 - 31/03/2026
-**שלב:** Responsive Design ו-UX Improvements  
+**Phase:** Responsive design + UX improvements  
 
-**מטרות:**
-- Responsive Design לכל המסכים (320px-4K)
-- תמיכת RTL מלאה בעברית
-- שיפורי נגישות (WCAG 2.1 Level A)
-- אופטימיזציה לביצועים (Bundle Size)
+**Goals:**
+- Responsive UI for all screens (320px-4K)
+- Full RTL support for Hebrew
+- Accessibility improvements (WCAG 2.1 Level A)
+- Performance optimization (bundle size)
 
-**תוצרים:**
-- UI מלא responsive
-- תמיכה במכשירים ניידים
-- ציונים משופרים ב-Lighthouse
+**Deliverables:**
+- Fully responsive UI
+- Mobile support
+- Improved Lighthouse scores
 
 ### 📅 Sprint 8: 01/04/2026 - 14/04/2026
-**שלב:** בדיקות ו-QA  
+**Phase:** Testing + QA  
 
-**מטרות:**
-- כתיבת Unit Tests למרכיבים קריטיים
-- Integration Tests ל-API
-- בדיקות Cross-Browser (Chrome/Firefox/Safari/Edge)
-- בדיקות שליליות (Negative Testing)
+**Goals:**
+- Write unit tests for critical components
+- Integration tests for the API
+- Cross-browser testing (Chrome/Firefox/Safari/Edge)
+- Negative testing
 
-**תוצרים:**
-- Test Coverage > 60%
-- דוח בדיקות QA
-- תיקון באגים
+**Deliverables:**
+- Test coverage > 60%
+- QA test report
+- Bug fixes
 
 ### 📅 Sprint 9: 15/04/2026 - 28/04/2026
-**שלב:** ביצועים ואבטחה  
+**Phase:** Performance + Security  
 
-**מטרות:**
-- Load Testing (500 משתמשים מקבילים)
-- Performance Optimization (API < 500ms)
-- בדיקות אבטחה (Penetration Testing)
-- הרצת OWASP ZAP
+**Goals:**
+- Load testing (500 concurrent users)
+- Performance optimization (API < 500ms)
+- Security testing (penetration testing)
+- Run OWASP ZAP
 
-**תוצרים:**
-- דוח Performance
-- תיקוני אבטחה
-- אופטימיזציות DB
+**Deliverables:**
+- Performance report
+- Security fixes
+- DB optimizations
 
 ### 📅 Sprint 10: 29/04/2026 - 12/05/2026
-**שלב:** פיצ'רים נוספים (Stretch Goals)  
+**Phase:** Additional features (Stretch goals)  
 
-**מטרות:**
-- מערכת Notes (אישיים/שיתופיים)
-- מאגר מבחנים (Past Exams)
-- מערכת Reputation/Badges
-- התראות Push (Notifications)
+**Goals:**
+- Notes system (personal/shared)
+- Past exams repository
+- Reputation/Badges system
+- Push notifications
 
-**תוצרים:**
-- תכונות מתקדמות
-- שיפור מעורבות משתמשים
+**Deliverables:**
+- Advanced features
+- Improved user engagement
 
 ### 📅 Sprint 11: 13/05/2026 - 26/05/2026
-**שלב:** הכנה ל-Production  
+**Phase:** Production readiness  
 
-**מטרות:**
-- הגדרת CI/CD Pipeline (GitHub Actions)
-- Docker Containers ל-Deployment
-- הגדרת Production Environment (AWS/Vercel)
-- Monitoring ו-Logging (Sentry, CloudWatch)
+**Goals:**
+- Set up CI/CD pipeline (GitHub Actions)
+- Docker containers for deployment
+- Configure production environment (AWS/Vercel)
+- Monitoring + logging (Sentry, CloudWatch)
 
-**תוצרים:**
-- סביבת Production מוכנה
-- תהליך Deploy אוטומטי
+**Deliverables:**
+- Production environment ready
+- Automated deployment process
 
 ### 📅 Sprint 12: 27/05/2026 - 09/06/2026
-**שלב:** Beta Testing ו-Feedback  
+**Phase:** Beta testing + Feedback  
 
-**מטרות:**
-- הרצת Beta עם 50-100 משתמשים
-- איסוף Feedback וניתוח שימוש
-- תיקון באגים קריטיים
-- שיפורים לפי פידבק
+**Goals:**
+- Run beta with 50-100 users
+- Collect feedback + analyze usage
+- Fix critical bugs
+- Apply improvements based on feedback
 
-**תוצרים:**
-- דוח Beta Testing
-- Bug Fixes
-- תיעוד משתמש
+**Deliverables:**
+- Beta testing report
+- Bug fixes
+- User documentation
 
 ### 📅 Sprint 13: 10/06/2026 - 01/07/2026
-**שלב:** השקה (Launch) ותחזוקה  
+**Phase:** Launch + maintenance  
 
-**מטרות:**
-- השקה רשמית (Production Launch)
-- מעקב פעילות ומשתמשים
-- תמיכה טכנית
-- תכנון Sprint 14+ (Post-Launch)
+**Goals:**
+- Official production launch
+- Monitor activity and users
+- Provide technical support
+- Plan Sprint 14+ (post-launch)
 
-**תוצרים:**
+**Deliverables:**
 - GeeksHub LIVE 🚀
-- דוח סיום פרויקט
-- תכנית תחזוקה
+- Project completion report
+- Maintenance plan
 
 ---
 
-## 📊 סיכום Milestones עיקריים
+## 📊 Key milestones summary
 
-| תאריך | Milestone |
-|------:|-----------|
-| 06/01/2026 | ✅ תשתית Frontend + Auth |
-| 20/01/2026 | ✅ Dashboard + Courses (נקודה נוכחית) |
+| Date | Milestone |
+|-----:|-----------|
+| 06/01/2026 | ✅ Frontend foundation + Auth |
+| 20/01/2026 | ✅ Dashboard + Courses (current point) |
 | 03/02/2026 | Backend + Admin Panel |
 | 17/02/2026 | Frontend-Backend Integration |
-| 03/03/2026 | מערכת העלאות |
+| 03/03/2026 | Upload system |
 | 17/03/2026 | AI Assistant |
-| 31/03/2026 | Responsive + UX Ready |
-| 14/04/2026 | QA Complete |
+| 31/03/2026 | Responsive + UX ready |
+| 14/04/2026 | QA complete |
 | 28/04/2026 | Performance + Security |
-| 26/05/2026 | Production Ready |
-| 09/06/2026 | Beta Complete |
+| 26/05/2026 | Production ready |
+| 09/06/2026 | Beta complete |
 | 01/07/2026 | 🚀 LAUNCH |
 
 ---
 
-## 🎯 KPIs להצלחת הפרויקט
+## 🎯 Project success KPIs
 
-- Code Coverage: > 60% Unit + Integration Tests
-- Performance: Page Load < 2s, API Response < 500ms
-- Uptime: 99.5% זמינות
-- User Satisfaction: Beta NPS Score > 40
-- Load Capacity: תמיכה ב-500 משתמשים מקבילים
+- Code coverage: > 60% unit + integration tests
+- Performance: Page load < 2s, API response < 500ms
+- Uptime: 99.5% availability
+- User satisfaction: Beta NPS score > 40
+- Load capacity: Support 500 concurrent users
