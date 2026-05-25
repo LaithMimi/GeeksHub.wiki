@@ -1,6 +1,6 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><h1>Architecture</h1>
+<!--StartFragment--><html><head></head><body>
 <hr>
 <h2>System overview</h2>
 <pre><code>Browser (React SPA)
