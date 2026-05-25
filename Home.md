@@ -15,10 +15,10 @@
 
 Page | What's covered
 -- | --
-[Getting Started](https://github.com/LaithMimi/GeeksHub/wiki/Getting Started) | Prerequisites, local setup, environment variables, seed data
+[Getting Started](https://github.com/LaithMimi/GeeksHub/wiki/Getting-Started) | Prerequisites, local setup, environment variables, seed data
 [Architecture](https://github.com/LaithMimi/GeeksHub/wiki/Architecture) | System design, frontend structure, backend structure, auth flow, AI pipeline
-[Product Flows](https://github.com/LaithMimi/GeeksHub/wiki/Product Flows) | End-to-end user journeys mapped to screens, API calls, and DB writes
-[API Reference](https://github.com/LaithMimi/GeeksHub/wiki/API Reference)| All endpoints, request/response shapes, auth rules, error codes
+[Product Flows](https://github.com/LaithMimi/GeeksHub/wiki/Product-Flows) | End-to-end user journeys mapped to screens, API calls, and DB writes
+[API Reference](https://github.com/LaithMimi/GeeksHub/wiki/API-Reference)| All endpoints, request/response shapes, auth rules, error codes
 [Database](https://github.com/LaithMimi/GeeksHub/wiki/Database) | Schema, entity relationships, naming conventions, known gaps
 [Infrastructure](https://github.com/LaithMimi/GeeksHub/wiki/Infrastructure) | GCS, Neon, Auth0, Gemini, deployment, CI/CD
 [Troubleshooting](https://github.com/LaithMimi/GeeksHub/wiki/Troubleshooting)| Common local and production issues with fixes
