@@ -1,5 +1,3 @@
-# Product Flows
-
 End-to-end journeys mapped to screens → API calls → database writes. Use this page when you need to understand what actually happens when a user does something.
 
 ---
