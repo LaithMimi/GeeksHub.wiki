@@ -1,6 +1,6 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><h1>Database</h1>
+<!--StartFragment--><html><head></head><body>
 <p>PostgreSQL via <a href="https://neon.tech/">Neon</a> with the <code>pgvector</code> extension for RAG embeddings.</p>
 <p>Tables are defined in <code>server/models.py</code> as SQLModel classes. <code>init_db()</code> (called on server startup via FastAPI lifespan) creates all tables if they don't exist.</p>
 <hr>
