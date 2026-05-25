@@ -5,10 +5,8 @@
 <hr>
 <h2>What is GeeksHub?</h2>
 <p>GeeksHub is a university course-materials platform for Azrieli College of Engineering. Students upload verified academic content (past exams, slides, notes), earn reputation points when their uploads are approved, and study using an AI assistant grounded in the actual course files.</p>
-<p>It is one of two products under the <strong>Quest</strong> brand:</p>
 <ul>
 <li><strong>GeeksHub</strong> — the Resource Engine (community knowledge base + AI search)</li>
-<li><strong>VibeLearn</strong> — the Mastery Engine (project-based assessment)</li>
 </ul>
 <hr>
 <h2>Pages</h2>
