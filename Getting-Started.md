@@ -1,6 +1,6 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><h1>Getting Started</h1>
+<!--StartFragment--><html><head></head><body>
 <p>Everything you need to run GeeksHub locally from scratch.</p>
 <hr>
 <h2>Prerequisites</h2>
