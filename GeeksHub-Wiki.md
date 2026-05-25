@@ -1,34 +1,18 @@
-# GeeksHub Wiki
 
-Welcome to the GeeksHub developer wiki. This is the authoritative reference for understanding, running, and extending the platform.
-
----
-
-## What is GeeksHub?
-
-GeeksHub is a university course-materials platform for Azrieli College of Engineering. Students upload verified academic content (past exams, slides, notes), earn reputation points when their uploads are approved, and study using an AI assistant grounded in the actual course files.
-
-It is one of two products under the **Quest** brand:
-- **GeeksHub** — the Resource Engine (community knowledge base + AI search)
-- **VibeLearn** — the Mastery Engine (project-based assessment)
-
----
-
-## Pages
-
-| Page | What's covered |
-|---|---|
-| [[Getting Started](https://claude.ai/chat/Getting-Started)](Getting-Started) | Prerequisites, local setup, environment variables, seed data |
-| [[Architecture](https://claude.ai/chat/Architecture)](Architecture) | System design, frontend structure, backend structure, auth flow, AI pipeline |
-| [[Product Flows](https://claude.ai/chat/Product-Flows)](Product-Flows) | End-to-end user journeys mapped to screens, API calls, and DB writes |
-| [[API Reference](https://claude.ai/chat/API-Reference)](API-Reference) | All endpoints, request/response shapes, auth rules, error codes |
-| [[Database](https://claude.ai/chat/Database)](Database) | Schema, entity relationships, naming conventions, known gaps |
-| [[Infrastructure](https://claude.ai/chat/Infrastructure)](Infrastructure) | GCS, Neon, Auth0, Gemini, deployment, CI/CD |
-| [[Troubleshooting](https://claude.ai/chat/Troubleshooting)](Troubleshooting) | Common local and production issues with fixes |
-| [[Contributing](https://claude.ai/chat/Contributing)](Contributing) | Branch strategy, PR rules, coding standards, testing expectations |
-
----
-
+<h2>What is GeeksHub?</h2>
+<p>GeeksHub is a university course-materials platform for Azrieli College of Engineering. Students upload verified academic content (past exams, slides, notes), earn reputation points when their uploads are approved, and study using an AI assistant grounded in the actual course files.</p>
+<hr>
+<h2>Pages</h2>
+Page | What's covered
+-- | --
+[Getting Started](https://github.com/LaithMimi/GeeksHub/wiki/Getting-Started) | Prerequisites, local setup, environment variables, seed data
+[Architecture](https://github.com/LaithMimi/GeeksHub/wiki/Architecture) | System design, frontend structure, backend structure, auth flow, AI pipeline
+[Product Flows](https://github.com/LaithMimi/GeeksHub/wiki/Product-Flows) | End-to-end user journeys mapped to screens, API calls, and DB writes
+[API Reference](https://github.com/LaithMimi/GeeksHub/wiki/API-Reference)| All endpoints, request/response shapes, auth rules, error codes
+[Database](https://github.com/LaithMimi/GeeksHub/wiki/Database) | Schema, entity relationships, naming conventions, known gaps
+[Infrastructure](https://github.com/LaithMimi/GeeksHub/wiki/Infrastructure) | GCS, Neon, Auth0, Gemini, deployment, CI/CD
+[Troubleshooting](https://github.com/LaithMimi/GeeksHub/wiki/Troubleshooting)| Common local and production issues with fixes
+[Contributing](https://github.com/LaithMimi/GeeksHub/wiki/Contributing)| Branch strategy, PR rules, coding standards, testing expectations
 ## Glossary
 
 | Term | Definition |
